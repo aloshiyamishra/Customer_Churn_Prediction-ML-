@@ -46,4 +46,4 @@ Future Improvements:
 - Real-time data integration
 
 Author:
-Priya Mishra
+Aloshiya Mishra
